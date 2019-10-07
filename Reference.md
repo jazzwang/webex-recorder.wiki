@@ -1,6 +1,6 @@
 There are different approaches to record the WebEx session.
 
-## Puppetter + Chrome
+## Puppeteer + Chrome
 
 * From Sebastian Pereyro
   * https://github.com/muralikg/puppetcam
