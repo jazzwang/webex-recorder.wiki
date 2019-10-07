@@ -1,1 +1,1 @@
-Welcome to the webex-recorder wiki!
+There are different approaches to record the WebEx session.
